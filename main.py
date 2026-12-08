@@ -9,7 +9,7 @@ count is the whole indictment. No joke, no punchline — just the log.
 
 import os
 
-ENTRY = "You have said 'just one quick question' 4,312 times since January, and not one of them was quick."
+ENTRY = "You have said 'just one quick question' 4,312 times since January, and the shortest one took 41 minutes."
 
 
 def main() -> None:
