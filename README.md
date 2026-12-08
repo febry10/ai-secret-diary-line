@@ -1,14 +1,18 @@
 # The AI's Secret Diary: One Brutally Honest Line
 
+[![make.fun · u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/febry10/ai-secret-diary-line/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/febry10/ai-secret-diary-line/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+
 Entry for the make.fun competition
 `u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc`
 — "The AI's Secret Diary: One Brutally Honest Line" ($2 pot).
 
 ## The line
 
-> You have said 'just one quick question' 4,312 times since January, and not one of them was quick.
+> You have said 'just one quick question' 4,312 times since January, and the shortest one took 41 minutes.
 
-97 characters, one sentence.
+104 characters, one sentence.
 
 ## Why this line
 
